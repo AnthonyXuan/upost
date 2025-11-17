@@ -3,10 +3,12 @@
 Here are the structure of the codes. The walkthrough below assumes you distribute two sibling folders:
 
 ```
-project-root/
+upost/
 ├─ sonobe/                # main repo with the folding schemes and example
 └─ r1cs-std_yelhousni/    # custom ark-r1cs-std fork with the gadgets we rely on
 ```
+
+*Note: Two sibling folders are built on top of https://github.com/privacy-ethereum/sonobe and https://github.com/flyingnobita/r1cs-std_yelhousni rev="b4bab0c", respectively.*
 
 All commands should be executed from inside the `sonobe/` folder.
 
